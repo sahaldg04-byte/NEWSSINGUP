@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>News Job Signup</title>
+<link rel="stylesheet" href="OB.css">
+<script defer src="OB.js"></script>
+
+</head>
+
+<body>
+
+<div class="form-box">
+    <!-- HEADER WITH BUTTON RIGHT -->
+    <div class="form-header">
+        <h2>📰 News Job Signup</h2>
+        <button id="themeToggle">🌙</button>
+    </div>
+
+    <!-- FORM START -->
+    <form id="newsForm">
+        <label>Full Name</label>
+        <input type="text" id="name">
+        <div id="nameMsg" class="msg"></div>
+
+        <label>Email (Gmail only)</label>
+        <input type="email" id="email">
+        <div id="emailMsg" class="msg"></div>
+
+        <label>Age</label>
+        <input type="number" id="age">
+        <div id="ageMsg" class="msg"></div>
+
+        <label>Job Category</label>
+        <select id="category">
+            <option value=""> Select Category </option>
+            <option value="onscreen">On-Screen</option>
+            <option value="field">Field</option>
+            <option value="editing">Editing</option>
+            <option value="language">Language</option>
+            <option value="sports">Sports</option>
+        </select>
+        <div id="categoryMsg" class="msg"></div>
+
+        <label>Job Role</label>
+        <select id="job">
+            <option value="">Select Job Role</option>
+        </select>
+        <div id="jobMsg" class="msg"></div>
+
+        <label>Skills</label>
+        <textarea id="skills"></textarea>
+        <div id="skillsMsg" class="msg"></div>
+
+        <button type="submit">Apply</button>
+    </form>
+
+    <div id="summary" class="summary"></div>
+</div>
+
+</body>
+</html>

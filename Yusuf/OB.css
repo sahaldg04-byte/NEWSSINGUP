@@ -1,0 +1,129 @@
+
+/* ---------- GENERAL STYLES ---------- */
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    transition: all 0.3s ease;
+}
+
+.form-box {
+    width: 440px;
+    background: #111;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px #ffb300;
+    transition: all 0.3s ease;
+}
+
+/* ---------- HEADER WITH BUTTON ---------- */
+.form-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* button right */
+    margin-bottom: 20px;
+}
+
+.form-header h2 {
+    margin: 0;
+    color: #ffb300;
+}
+
+/* ---------- LIGHT/DARK BUTTON ---------- */
+#themeToggle {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: #ffb300;
+}
+
+/* ---------- FORM ELEMENTS ---------- */
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    background: #000;
+    color: #fff;
+    border: 1px solid #ffb300;
+    transition: all 0.3s ease;
+}
+
+textarea {
+    height: 70px;
+    resize: none;
+}
+
+button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #ffb300;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background: #e6a200;
+}
+
+/* ---------- MESSAGES ---------- */
+.msg {
+    font-size: 13px;
+    margin-top: 3px;
+}
+
+.error {
+    color: red;
+}
+
+.success {
+    color: #00ff7f;
+}
+
+/* ---------- SUMMARY BOX ---------- */
+.summary {
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid #ffb300;
+    border-radius: 5px;
+    display: none;
+    transition: all 0.3s ease;
+}
+
+/* ---------- LIGHT MODE ---------- */
+body.light {
+    background: #f4f4f4;
+    color: #000;
+}
+
+body.light .form-box {
+    background: #fff;
+    box-shadow: 0 0 15px #ffb300;
+}
+
+body.light input, body.light select, body.light textarea {
+    background: #f9f9f9;
+    color: #000;
+    border: 1px solid #ffb300;
+}
+
+body.light .summary {
+    background: #fff;
+    color: #000;
+}
